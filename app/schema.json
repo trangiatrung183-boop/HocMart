@@ -1,0 +1,2684 @@
+{
+  "TaiKhoan": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "hoTen",
+      "type": "NVARCHAR(150)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soDienThoai",
+      "type": "VARCHAR(20)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "email",
+      "type": "NVARCHAR(254)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "matKhauHash",
+      "type": "VARCHAR(255)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soLanSai",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "khoaDen",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "VaiTro": [
+    {
+      "name": "ma",
+      "type": "VARCHAR(30)",
+      "pk": true,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "ten",
+      "type": "NVARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "TaiKhoanVaiTro": [
+    {
+      "name": "taiKhoanId",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "vaiTroMa",
+      "type": "VARCHAR(30)",
+      "pk": true,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "VaiTro.ma"
+    }
+  ],
+  "PhienDangNhap": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taiKhoanId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "tokenHash",
+      "type": "VARCHAR(255)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "vaiTroTaiLucCap",
+      "type": "NVARCHAR(500)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "hetHanLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "thuHoiLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "MaXacThuc": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taiKhoanId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "soDienThoaiDich",
+      "type": "VARCHAR(20)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "mucDich",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "otpHash",
+      "type": "VARCHAR(255)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "hetHanLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soLanSai",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "DiaChi": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taiKhoanId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "tenNguoiNhan",
+      "type": "NVARCHAR(150)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soDienThoai",
+      "type": "VARCHAR(20)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "diaChiDayDu",
+      "type": "NVARCHAR(1000)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "macDinh",
+      "type": "BIT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "ThamSoCauHinh": [
+    {
+      "name": "ma",
+      "type": "VARCHAR(100)",
+      "pk": true,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "giaTri",
+      "type": "NVARCHAR(1000)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "kieuDuLieu",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "capNhatBoiId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "capNhatLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "ThongBao": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taiKhoanNhanId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "vaiTroNhanMa",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "VaiTro.ma"
+    },
+    {
+      "name": "kenh",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "dichNhan",
+      "type": "NVARCHAR(300)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "noiDung",
+      "type": "NVARCHAR(MAX)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "NhatKyHeThong": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "nguoiThaoTacId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "hanhDong",
+      "type": "VARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "loaiDoiTuong",
+      "type": "VARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maDoiTuong",
+      "type": "VARCHAR(128)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "noiDung",
+      "type": "NVARCHAR(MAX)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "DanhMuc": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "ten",
+      "type": "NVARCHAR(200)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "moTa",
+      "type": "NVARCHAR(MAX)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "anhDaiDien",
+      "type": "NVARCHAR(2048)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "thuTu",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "SanPham": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "danhMucId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "DanhMuc.id"
+    },
+    {
+      "name": "ten",
+      "type": "NVARCHAR(250)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "moTa",
+      "type": "NVARCHAR(MAX)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "AnhSanPham": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "sanPhamId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "SanPham.id"
+    },
+    {
+      "name": "url",
+      "type": "NVARCHAR(2048)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "thuTu",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "BienThe": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "sanPhamId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "SanPham.id"
+    },
+    {
+      "name": "sku",
+      "type": "VARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "thuocTinh",
+      "type": "NVARCHAR(1000)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "gia",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "TonKho": [
+    {
+      "name": "bienTheId",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "BienThe.id"
+    },
+    {
+      "name": "tonThucTe",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "tonDaGiu",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "tonHong",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "tonCachLy",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "KhuyenMai": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maCode",
+      "type": "VARCHAR(50)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "loaiGiam",
+      "type": "VARCHAR(20)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "giaTriGiam",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "mucGiamToiDa",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "giaTriDonToiThieu",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "batDau",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "ketThuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "gioiHanTong",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "gioiHanMoiTaiKhoan",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "GioHang": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taiKhoanId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "maPhienKhach",
+      "type": "VARCHAR(128)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "ChiTietGioHang": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "gioId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "GioHang.id"
+    },
+    {
+      "name": "bienTheId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "BienThe.id"
+    },
+    {
+      "name": "soLuong",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "DonHang": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maDon",
+      "type": "VARCHAR(50)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "taiKhoanId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "khuyenMaiId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "KhuyenMai.id"
+    },
+    {
+      "name": "khoaChongLap",
+      "type": "VARCHAR(128)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "tenNguoiNhan",
+      "type": "NVARCHAR(150)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soDienThoaiNhan",
+      "type": "VARCHAR(20)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "diaChiNhan",
+      "type": "NVARCHAR(1000)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "ghiChu",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "phuongThucThanhToan",
+      "type": "VARCHAR(20)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThaiDon",
+      "type": "VARCHAR(40)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThaiThanhToan",
+      "type": "VARCHAR(40)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "tienHang",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "tienGiam",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "phiGiao",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "tongThanhToan",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maCodeSnapshot",
+      "type": "VARCHAR(50)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "luotKhuyenMaiConTinh",
+      "type": "BIT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "hanThanhToan",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soNgayDoiTraSnapshot",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "banGiaoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "giaoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soKien",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trongLuongGram",
+      "type": "DECIMAL(12,3)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "daiCm",
+      "type": "DECIMAL(10,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "rongCm",
+      "type": "DECIMAL(10,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "caoCm",
+      "type": "DECIMAL(10,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "ChiTietDonHang": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "donId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "DonHang.id"
+    },
+    {
+      "name": "bienTheId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "BienThe.id"
+    },
+    {
+      "name": "skuSnapshot",
+      "type": "VARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "tenSanPhamSnapshot",
+      "type": "NVARCHAR(250)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "thuocTinhSnapshot",
+      "type": "NVARCHAR(1000)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soLuong",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "donGiaSnapshot",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "giamGiaPhanBo",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "LichSuDonHang": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "donId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "DonHang.id"
+    },
+    {
+      "name": "nguoiThaoTacId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "trangThaiCu",
+      "type": "VARCHAR(40)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThaiMoi",
+      "type": "VARCHAR(40)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "noiDung",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "GiaoDichThanhToan": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "donId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "DonHang.id"
+    },
+    {
+      "name": "giaoDichGocId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "GiaoDichThanhToan.id"
+    },
+    {
+      "name": "deNghiHoanId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "DeNghiHoanTien.id"
+    },
+    {
+      "name": "nguoiGhiNhanId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "loai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maThamChieu",
+      "type": "VARCHAR(128)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "maDoiTac",
+      "type": "VARCHAR(128)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maChungTuThuCong",
+      "type": "VARCHAR(128)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "khoaChongLap",
+      "type": "VARCHAR(128)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "soTien",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "hoanTatLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "DeNghiHoanTien": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maDeNghi",
+      "type": "VARCHAR(50)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "donId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "DonHang.id"
+    },
+    {
+      "name": "giaoDichThuGocId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "GiaoDichThanhToan.id"
+    },
+    {
+      "name": "yeuCauHuyId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "YeuCauHuy.id"
+    },
+    {
+      "name": "yeuCauDoiTraId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "YeuCauDoiTra.id"
+    },
+    {
+      "name": "nguoiDuyetId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "nguon",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "lyDo",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soTien",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "phuongThucHoan",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "thongTinNhanHoan",
+      "type": "NVARCHAR(1000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maYeuCauHoan",
+      "type": "VARCHAR(128)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "lyDoQuyetDinh",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "duyetLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "YeuCauHuy": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "donId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "DonHang.id"
+    },
+    {
+      "name": "lyDo",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "nguoiDuyetId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "lyDoQuyetDinh",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "duyetLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "khoXacNhanDungLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "YeuCauDoiTra": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maYeuCau",
+      "type": "VARCHAR(50)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "donId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "DonHang.id"
+    },
+    {
+      "name": "lyDo",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "nguoiDuyetId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "lyDoQuyetDinh",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "duyetLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "ChiTietYeuCauDoiTra": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "yeuCauId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "YeuCauDoiTra.id"
+    },
+    {
+      "name": "dongDonId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "ChiTietDonHang.id"
+    },
+    {
+      "name": "soLuong",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soTienDuocHoan",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "LichSuYeuCauDoiTra": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "yeuCauId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "YeuCauDoiTra.id"
+    },
+    {
+      "name": "nguoiThaoTacId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "trangThaiCu",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThaiMoi",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "noiDung",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "TepYeuCauDoiTra": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "yeuCauId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "YeuCauDoiTra.id"
+    },
+    {
+      "name": "url",
+      "type": "NVARCHAR(2048)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "loaiTep",
+      "type": "VARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "dungLuongByte",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "DanhGia": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "dongDonId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": "ChiTietDonHang.id"
+    },
+    {
+      "name": "tacGiaId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "soSao",
+      "type": "TINYINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "noiDung",
+      "type": "NVARCHAR(MAX)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "nguoiDuyetId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "duyetLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "lyDoKiemDuyet",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "phanHoiCuaHang",
+      "type": "NVARCHAR(MAX)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "phanHoiLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "TepDanhGia": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "danhGiaId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "DanhGia.id"
+    },
+    {
+      "name": "url",
+      "type": "NVARCHAR(2048)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "loaiTep",
+      "type": "VARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "dungLuongByte",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "YeuCauHoTro": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maYeuCau",
+      "type": "VARCHAR(50)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "donId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "DonHang.id"
+    },
+    {
+      "name": "chuDe",
+      "type": "NVARCHAR(200)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "phanLoai",
+      "type": "NVARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "thongTinLienHe",
+      "type": "NVARCHAR(300)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "nguoiXuLyId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "capNhatLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "TinNhanHoTro": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "yeuCauId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "YeuCauHoTro.id"
+    },
+    {
+      "name": "nguoiGuiId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "loaiNguoiGui",
+      "type": "VARCHAR(20)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "noiDung",
+      "type": "NVARCHAR(MAX)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "PhieuKho": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "maPhieu",
+      "type": "VARCHAR(50)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "loai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "donId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "DonHang.id"
+    },
+    {
+      "name": "yeuCauDoiTraId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "YeuCauDoiTra.id"
+    },
+    {
+      "name": "nguoiLapId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "nguoiDuyetId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "TaiKhoan.id"
+    },
+    {
+      "name": "lyDo",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "chungTu",
+      "type": "NVARCHAR(2048)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "duyetLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "hoanTatLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "ChiTietPhieuKho": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "phieuId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "PhieuKho.id"
+    },
+    {
+      "name": "bienTheId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "BienThe.id"
+    },
+    {
+      "name": "dongDonId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "ChiTietDonHang.id"
+    },
+    {
+      "name": "dongDoiTraId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": "ChiTietYeuCauDoiTra.id"
+    },
+    {
+      "name": "soLuongDuKien",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soLuongThucNhan",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "soDemKiemKe",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "phanLoai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "bienDongTonThucTe",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "bienDongTonGiu",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "bienDongTonHong",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "bienDongTonCachLy",
+      "type": "INT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "DonViVanChuyen": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "ma",
+      "type": "VARCHAR(50)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": null
+    },
+    {
+      "name": "ten",
+      "type": "NVARCHAR(200)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(30)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "VanDon": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "donId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": true,
+      "fk": "DonHang.id"
+    },
+    {
+      "name": "donViVanChuyenId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "DonViVanChuyen.id"
+    },
+    {
+      "name": "trackingNumber",
+      "type": "VARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThai",
+      "type": "VARCHAR(40)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "tienCOD",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "phiGiaoHang",
+      "type": "DECIMAL(19,2)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "taoLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "dongBoGanNhatLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "mocSuKienHienTaiLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ],
+  "LichSuVanChuyen": [
+    {
+      "name": "id",
+      "type": "BIGINT",
+      "pk": true,
+      "identity": true,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "vanDonId",
+      "type": "BIGINT",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": "VanDon.id"
+    },
+    {
+      "name": "maSuKien",
+      "type": "VARCHAR(128)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThaiHang",
+      "type": "NVARCHAR(100)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "trangThaiChuan",
+      "type": "VARCHAR(40)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "suKienLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "nhanLuc",
+      "type": "DATETIME2(0)",
+      "pk": false,
+      "identity": false,
+      "nullable": false,
+      "unique": false,
+      "fk": null
+    },
+    {
+      "name": "noiDung",
+      "type": "NVARCHAR(2000)",
+      "pk": false,
+      "identity": false,
+      "nullable": true,
+      "unique": false,
+      "fk": null
+    }
+  ]
+}

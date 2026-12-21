@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.env
+.runtime/
+uploads/
+LOCAL_ACCOUNTS.md
