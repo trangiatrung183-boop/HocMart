@@ -1,3 +1,11 @@
+# TÁC DỤNG: Khởi tạo database: tạo DB nếu chưa có, tạo bảng (create_all), nâng cấp cột thiếu,
+#   nạp vai trò, cấu hình và dữ liệu mẫu. Không xóa dữ liệu có sẵn.
+# NHẬN TỪ: start-demo.ps1, tests/test_api.py, tests/test_demo_gateways.py, chạy tay.
+# GỬI ĐẾN / CHUYỂN TIẾP:
+#   -> app/database.py : engine, make_engine, metadata, tables
+#   -> app/service.py  : ROLES, now, Service
+#   -> app/seed.json   : dữ liệu mẫu
+#   -> SQL Server
 """Create a new dedicated SQL Server database; never drops existing objects."""
 import json,sys
 from pathlib import Path

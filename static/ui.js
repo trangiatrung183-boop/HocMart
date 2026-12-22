@@ -1,3 +1,7 @@
+// TÁC DỤNG: Hàm tiện ích giao diện dùng chung: escape HTML (e), định dạng tiền/ngày, icon, logo,
+//   nút, ô nhập, form, bảng, badge, ảnh minh họa, khung upload/đính kèm.
+// NHẬN TỪ: static/app.js, static/store.js, static/customer.js, static/staff.js.
+// GỬI ĐẾN / CHUYỂN TIẾP: Không gọi file nào, không gọi API (chỉ trả về chuỗi HTML).
 export const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const money=n=>new Intl.NumberFormat('vi-VN',{style:'currency',currency:'VND'}).format(n||0);
 export const date=v=>v?new Date(v).toLocaleString('vi-VN',{dateStyle:'short',timeStyle:'short',timeZone:'Asia/Ho_Chi_Minh'}):'—';

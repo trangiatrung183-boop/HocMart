@@ -1,3 +1,13 @@
+# TÁC DỤNG: Mô phỏng bên thứ ba khi chạy demo: OTP (requestOtp/verifyOtp), cổng thanh toán online
+#   (startOnline/finishDemoPayment), hãng vận chuyển (createDemoShipment/demoShippingEvent).
+#   Chỉ bật khi HOCMART_DEMO_GATEWAYS=1, DB tên HocMartFastAPI_Test_*, không có HOCMART_ODBC, request từ localhost.
+# NHẬN TỪ: app/service.py (Service.execute chuyển các action demo sang đây).
+# GỬI ĐẾN / CHUYỂN TIẾP:
+#   -> app/service.py  : OTP đúng thì gọi lại svc.execute('register'|'resetPassword'|'profile');
+#                        thanh toán gọi svc.refresh_payment(), svc.history(), svc.cancel();
+#                        sự kiện vận chuyển gọi svc.order_action('orderStep')
+#   -> app/database.py : DB_NAME, tables
+#   -> app/security.py : token()
 """Local demonstration of the external participants in HọcMart sequences."""
 import hmac
 import os

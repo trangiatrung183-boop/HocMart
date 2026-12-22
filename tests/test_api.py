@@ -1,3 +1,9 @@
+# TÁC DỤNG: Kiểm thử tích hợp toàn luồng (đăng ký, giỏ, đặt hàng, hủy, kho, giao, COD, đổi trả, hoàn tiền...)
+#   trên một database test riêng HocMartFastAPI_Test_<ngẫu nhiên>, không đụng DB thật.
+# GỬI ĐẾN / CHUYỂN TIẾP:
+#   -> scripts/init_db.py : tạo DB test
+#   -> app/main.py        : gọi /api/shop qua FastAPI TestClient (rồi tới app/service.py)
+#   -> app/database.py    : đọc bảng để kiểm tra kết quả
 """Integration tests against an isolated SQL Server database, never production."""
 import json,os,sys,unittest,secrets
 from pathlib import Path

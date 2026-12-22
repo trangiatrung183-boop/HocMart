@@ -1,3 +1,9 @@
+# TÁC DỤNG: Tạo tài khoản demo cho từng vai trò (ADMIN, SALES, WAREHOUSE, ACCOUNTANT, COURIER)
+#   trên server đang chạy; lưu thông tin đăng nhập vào LOCAL_ACCOUNTS.md và .runtime/demo_accounts.json.
+# NHẬN TỪ: chạy tay sau khi server đã chạy (start.ps1 / start-demo.ps1).
+# GỬI ĐẾN / CHUYỂN TIẾP:
+#   -> HTTP POST /api/shop (app/main.py -> app/service.py): bootstrap, saveAccount, login...
+#   -> app/database.py : ROOT (đường dẫn thư mục dự án)
 """Provision local demo logins; keep credentials in the ignored local files."""
 import argparse
 import json

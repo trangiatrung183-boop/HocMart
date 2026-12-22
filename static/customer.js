@@ -1,3 +1,11 @@
+// TÁC DỤNG: Trang khách hàng: đăng nhập/đăng ký/OTP, hồ sơ, địa chỉ, đơn của tôi, tra cứu đơn,
+//   hủy đơn, đổi trả, đánh giá, thông báo, yêu cầu hỗ trợ, thanh toán online demo.
+// NHẬN TỪ: static/app.js; static/staff.js dùng lại orderDetail, returnCard, ticketDetail.
+// GỬI ĐẾN / CHUYỂN TIẾP:
+//   -> static/app.js : app.call('profile' | 'address' | 'lookup' | 'cancelOrder' | 'returnRequest' |
+//                      'review' | 'ticket' | 'ticketMessage' | 'requestOtp' | 'verifyOtp' |
+//                      'startOnline' | 'finishDemoPayment' ...) -> /api/shop -> app/service.py
+//   -> static/ui.js  : hàm dựng HTML
 import {app,finish} from './app.js';
 import {e,money,date,icon,btn,field,select,check,submit,form,empty,art,badge,uploads,attachments,table} from './ui.js';
 const roles={CUSTOMER:'Khách hàng',ADMIN:'Quản trị viên',SALES:'Bán hàng',WAREHOUSE:'Nhân viên kho',ACCOUNTANT:'Kế toán'};

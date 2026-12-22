@@ -1,3 +1,8 @@
+# TÁC DỤNG: Kiểm thử các luồng mô phỏng (OTP, thanh toán online, hãng vận chuyển) với HOCMART_DEMO_GATEWAYS=1
+#   trên database test riêng.
+# GỬI ĐẾN / CHUYỂN TIẾP:
+#   -> scripts/init_db.py : tạo DB test
+#   -> app/main.py        : gọi /api/shop qua TestClient -> app/service.py -> app/demo_integrations.py
 import os
 import secrets
 from pathlib import Path

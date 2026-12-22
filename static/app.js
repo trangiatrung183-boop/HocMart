@@ -1,3 +1,13 @@
+// TÁC DỤNG: Lõi frontend: object app (dữ liệu, router theo hash #/..., render, modal, toast),
+//   app.call(action, data) gửi nghiệp vụ, upload ảnh, bắt sự kiện click/submit rồi chia cho từng module.
+// NHẬN TỪ: static/index.html (script module).
+// GỬI ĐẾN / CHUYỂN TIẾP:
+//   -> POST/GET /api/shop (app/main.py -> app/service.py), nhận {result, view} và gán app.data = view
+//   -> POST /api/files (upload ảnh)
+//   -> static/store.js    : storePage / storeAction / storeSubmit (cửa hàng, giỏ, đặt hàng)
+//   -> static/customer.js : customerPage / customerAction / customerSubmit (tài khoản, đơn, đổi trả, hỗ trợ)
+//   -> static/staff.js    : staffPage / staffAction / staffSubmit (trang /staff/*)
+//   -> static/ui.js       : hàm dựng HTML dùng chung
 import {e,money,date,icon,logo,btn,field,select,check,submit,form,empty,uploads,attachments,art,badge,table,names} from './ui.js';
 import {storePage,storeAction,storeSubmit} from './store.js';
 import {customerPage,customerAction,customerSubmit,orderDetail,ticketDetail} from './customer.js';

@@ -1,3 +1,9 @@
+# TÁC DỤNG: Định nghĩa cơ sở dữ liệu. Dựng bảng SQLAlchemy từ app/schema.json, thêm cột/bảng mở rộng,
+#   unique index, CHECK constraint; tạo engine kết nối SQL Server từ biến môi trường HOCMART_*.
+# NHẬN TỪ: app/main.py, app/service.py, app/demo_integrations.py, scripts/*, tests/*.
+# GỬI ĐẾN / CHUYỂN TIẾP:
+#   -> app/schema.json : đọc cấu trúc 36 bảng gốc
+#   -> SQL Server      : qua pyodbc (engine)
 """SQL Server schema from the document, plus explicit local app extensions."""
 import json
 import os

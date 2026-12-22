@@ -1,3 +1,12 @@
+// TÁC DỤNG: Trang nội bộ /staff/* theo vai trò: tổng quan, đơn hàng, kho, giao hàng, đối soát COD,
+//   đổi trả/hoàn tiền, sản phẩm, mã giảm giá, tài khoản, cấu hình, đánh giá, hỗ trợ, báo cáo CSV.
+// NHẬN TỪ: static/app.js (đường dẫn bắt đầu bằng /staff).
+// GỬI ĐẾN / CHUYỂN TIẾP:
+//   -> static/app.js      : app.call(api) với api = 'orderStep' | 'assignCourier' | 'stockReceive' | 'codPreview' |
+//                           'codConfirm' | 'refund' | 'saveProduct' | 'saveAccount' ...) -> /api/shop
+//                           -> app/service.py; csvDownload để xuất báo cáo
+//   -> static/customer.js : orderDetail, returnCard, ticketDetail (dùng lại giao diện chi tiết)
+//   -> static/ui.js       : hàm dựng HTML
 import {app,finish,csvDownload} from './app.js';
 import {e,money,date,icon,logo,btn,field,select,check,submit,form,empty,badge,uploads,attachments,table,names} from './ui.js';
 import {orderDetail,returnCard,ticketDetail} from './customer.js';

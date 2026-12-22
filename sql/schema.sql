@@ -1,3 +1,6 @@
+-- TÁC DỤNG: Script SQL tham khảo tạo toàn bộ bảng, index, ràng buộc (tương đương app/database.py).
+--   Dùng khi muốn tạo DB bằng tay trong SQL Server Management Studio.
+-- GỬI ĐẾN / CHUYỂN TIẾP: Không gọi file nào; ứng dụng thực tế tạo bảng qua scripts/init_db.py.
 -- LearnSmart: 36 bảng từ ERD + 3 bảng mở rộng ứng dụng.
 -- Tạo mới trong database rỗng; init_db.py dùng create_all an toàn khi chạy lại.
 
@@ -722,10 +725,10 @@ GO
 ALTER TABLE [GioHang] ADD CONSTRAINT [FK_GioHang_taiKhoanId] FOREIGN KEY([taiKhoanId]) REFERENCES [TaiKhoan] (id);
 GO
 
-CREATE UNIQUE INDEX [UX_GioHang_Khach] ON [GioHang] ([maPhienKhach]) WHERE maPhienKhach IS NOT NULL;
+CREATE UNIQUE INDEX [UX_GioHang_TaiKhoan] ON [GioHang] ([taiKhoanId]) WHERE taiKhoanId IS NOT NULL;
 GO
 
-CREATE UNIQUE INDEX [UX_GioHang_TaiKhoan] ON [GioHang] ([taiKhoanId]) WHERE taiKhoanId IS NOT NULL;
+CREATE UNIQUE INDEX [UX_GioHang_Khach] ON [GioHang] ([maPhienKhach]) WHERE maPhienKhach IS NOT NULL;
 GO
 
 ALTER TABLE [ChiTietGioHang] ADD CONSTRAINT [FK_ChiTietGioHang_bienTheId] FOREIGN KEY([bienTheId]) REFERENCES [BienThe] (id);

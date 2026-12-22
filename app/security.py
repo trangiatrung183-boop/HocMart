@@ -1,3 +1,8 @@
+# TÁC DỤNG: Hàm bảo mật dùng chung: digest() (SHA-256), token() (chuỗi ngẫu nhiên),
+#   hash_password()/verify_password() (PBKDF2-SHA256, 600.000 vòng).
+# NHẬN TỪ: app/main.py (phiên), app/service.py (mật khẩu, mã khôi phục, chữ ký báo giá),
+#   app/demo_integrations.py (token).
+# GỬI ĐẾN / CHUYỂN TIẾP: Không gọi file nào trong dự án (chỉ thư viện chuẩn).
 import hashlib
 import hmac
 import secrets

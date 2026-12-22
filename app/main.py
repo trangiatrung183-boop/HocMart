@@ -1,3 +1,12 @@
+# TÁC DỤNG: Điểm vào HTTP của backend FastAPI. Kiểm tra request (Origin, JSON, kích thước),
+#   đọc cookie phiên hm_session, mở transaction SQL Server + khóa sp_getapplock, bắt lỗi và trả JSON.
+#   Endpoint: POST/GET /api/shop (mọi nghiệp vụ), POST/GET /api/files (ảnh), GET /api/health, / (trang SPA).
+# NHẬN TỪ: static/app.js (app.call -> /api/shop, upload -> /api/files), tests/*, scripts/create_demo_accounts.py.
+# GỬI ĐẾN / CHUYỂN TIẾP:
+#   -> app/service.py   : Service.expire_online_orders(), Service.execute(action), Service.view()
+#   -> app/database.py  : engine, ROOT, tables (kết nối và bảng)
+#   -> app/security.py  : digest(), token() cho phiên
+#   -> static/index.html: trả về trang chủ; /static phục vụ thư mục static/
 import json
 import logging
 import os

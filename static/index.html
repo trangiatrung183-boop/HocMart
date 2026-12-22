@@ -1,4 +1,11 @@
 <!doctype html>
+<!--
+  TÁC DỤNG: Trang HTML duy nhất của SPA: khung #app, #modal-root, #toast-root.
+  NHẬN TỪ: app/main.py (route "/").
+  GỬI ĐẾN / CHUYỂN TIẾP:
+    -> static/style.css : giao diện
+    -> static/app.js    : nạp module chính, app.js dựng toàn bộ trang
+-->
 <html lang="vi">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="LearnSmart — đồ dùng học tập và những điều nhỏ xinh. Thanh toán khi nhận hàng."><title>LearnSmart — Nhỏ xinh cho ngày học lớn</title><link rel="icon" href="/static/favicon.svg"><link rel="stylesheet" href="/static/style.css"></head>
 <body><div id="app"><div class="loading"><h1>LearnSmart.</h1><div class="spinner"></div><p>Đang mở cửa hàng…</p></div></div><div id="modal-root"></div><div id="toast-root" role="status" aria-live="polite"></div><script type="module" src="/static/app.js"></script></body>

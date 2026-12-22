@@ -1,3 +1,15 @@
+# TÁC DỤNG: Toàn bộ nghiệp vụ. Service.execute(action, data) chuyển mỗi action đến handler:
+#   tài khoản/giỏ/quote/checkout (ngay trong execute), order_action, return_action, cod,
+#   admin_action, stock_action, review_action, ticket_action. Service.view() dựng dữ liệu
+#   trả về giao diện, lọc theo vai trò. Quản lý tồn kho, trạng thái đơn, tiền, lịch sử, thông báo.
+# NHẬN TỪ: app/main.py (mỗi request), app/demo_integrations.py (gọi lại execute/order_action),
+#   scripts/init_db.py (ROLES, now).
+# GỬI ĐẾN / CHUYỂN TIẾP:
+#   -> app/database.py         : tables (đọc/ghi mọi bảng qua SQLAlchemy)
+#   -> app/demo_integrations.py: action requestOtp/verifyOtp/startOnline/finishDemoPayment/
+#                                createDemoShipment/demoShippingEvent khi chế độ demo bật
+#   -> app/security.py         : băm mật khẩu, digest, token
+#   -> app/main.py             : trả {result} và view() để main.py đóng gói JSON
 """Business transactions. All writes run within SQL Server transactions."""
 import json
 import secrets
